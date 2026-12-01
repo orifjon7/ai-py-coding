@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Orifjon — data science and Python portfolio" />
+  <title>Orifjon — Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Go to top">
+      <span class="brand-mark">O</span>
+      <span>ORIFJON<span class="dot">.</span></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span>
+      <span class="sr-only">Toggle menu</span>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="mailto:hello@orifjon.dev">Let's talk <span>↗</span></a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
+        <h1>Data with<br><span class="outline">direction.</span></h1>
+        <p class="hero-intro">I turn complex data into clear decisions—building practical forecasting models, thoughtful analysis, and useful tools.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-button" href="#about">More about me <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Data science dashboard illustration">
+        <div class="grid-lines"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="metric-card">
+          <span class="metric-label">FORECAST ACCURACY</span>
+          <strong>94<span>%</span></strong>
+          <div class="mini-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+        <div class="floating-tag tag-one">PYTHON</div>
+        <div class="floating-tag tag-two">PANDAS</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Skills">
+      <div class="ticker-track">
+        <span>PYTHON</span><b>✦</b><span>DATA ANALYSIS</span><b>✦</b><span>MACHINE LEARNING</span><b>✦</b><span>FORECASTING</span><b>✦</b>
+        <span>PYTHON</span><b>✦</b><span>DATA ANALYSIS</span><b>✦</b><span>MACHINE LEARNING</span><b>✦</b><span>FORECASTING</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="section-heading reveal">
+        <div>
+          <p class="kicker">01 / SELECTED WORK</p>
+          <h2>Projects that make<br><em>numbers useful.</em></h2>
+        </div>
+        <p class="section-note">A selection of analytical work focused on prediction, interpretation, and real-world impact.</p>
+      </div>
+
+      <article class="project-card reveal">
+        <div class="project-info">
+          <div class="project-number">01</div>
+          <p class="project-type">TIME SERIES · FORECASTING</p>
+          <h3>Exponential<br>Smoothing</h3>
+          <p>Comparing SES and Holt models to forecast weekly shopping-mall sales and understand trend behavior.</p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Python</li><li>Pandas</li><li>Matplotlib</li>
+          </ul>
+        </div>
+        <div class="chart-panel">
+          <div class="chart-header">
+            <div>
+              <span>WEEKLY SALES</span>
+              <strong>Forecast comparison</strong>
+            </div>
+            <span class="chart-unit">매출 [만원]</span>
+          </div>
+          <div class="chart">
+            <svg viewBox="0 0 760 380" role="img" aria-label="Chart comparing actual, SES forecast, and Holt forecast">
+              <g class="chart-grid">
+                <line x1="55" y1="40" x2="730" y2="40"/><line x1="55" y1="105" x2="730" y2="105"/>
+                <line x1="55" y1="170" x2="730" y2="170"/><line x1="55" y1="235" x2="730" y2="235"/>
+                <line x1="55" y1="300" x2="730" y2="300"/>
+              </g>
+              <g class="chart-labels">
+                <text x="20" y="45">80</text><text x="20" y="110">70</text><text x="20" y="175">60</text>
+                <text x="20" y="240">50</text><text x="20" y="305">40</text>
+              </g>
+              <polyline class="line train" points="55,290 90,270 125,278 160,250 195,255 230,228 265,240 300,205 335,220 370,190 405,205 440,176 475,188"/>
+              <polyline class="line test" points="475,188 510,168 545,175 580,150 615,155 650,130 685,138 720,112"/>
+              <polyline class="line ses" points="475,188 510,176 545,164 580,152 615,140 650,128 685,116 720,104"/>
+              <polyline class="line holt" points="475,188 510,173 545,158 580,143 615,128 650,113 685,98 720,83"/>
+              <g class="chart-dots">
+                <circle cx="475" cy="188" r="4"/><circle cx="510" cy="168" r="4"/><circle cx="545" cy="175" r="4"/>
+                <circle cx="580" cy="150" r="4"/><circle cx="615" cy="155" r="4"/><circle cx="650" cy="130" r="4"/>
+                <circle cx="685" cy="138" r="4"/><circle cx="720" cy="112" r="4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="chart-legend">
+            <span><i class="black"></i>Train</span><span><i class="orange"></i>Test</span>
+            <span><i class="red"></i>SES 예측</span><span><i class="blue"></i>Holt 예측</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-mark reveal">A<span>/</span></div>
+      <div class="about-copy reveal">
+        <p class="kicker">02 / ABOUT</p>
+        <h2>Curiosity first.<br><em>Clarity always.</em></h2>
+        <p>I’m a Python and data enthusiast interested in turning raw information into practical insight. My approach combines statistical thinking, clean code, and strong visual communication.</p>
+        <div class="stats">
+          <div><strong>01</strong><span>Core focus</span><small>Data Science</small></div>
+          <div><strong>4+</strong><span>Core tools</span><small>Python ecosystem</small></div>
+          <div><strong>∞</strong><span>Mindset</span><small>Keep learning</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="kicker reveal">03 / CONTACT</p>
+      <div class="contact-row reveal">
+        <h2>Have a problem<br>worth <em>solving?</em></h2>
+        <a class="circle-button" href="mailto:hello@orifjon.dev" aria-label="Send me an email">
+          <span>LET'S TALK</span><b>↗</b>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">O</span><span>ORIFJON<span class="dot">.</span></span></a>
+    <p>© 2026 · Built with curiosity</p>
+    <div><a href="#">LinkedIn</a><a href="#">GitHub</a></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
